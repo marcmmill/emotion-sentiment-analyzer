@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+runs/
+
+# ML artifacts (keep if you explicitly want them versioned)
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+saved_models/
+SavedModel/
+tensorboard/
